@@ -24,20 +24,20 @@ So :
 
 **_Example:_**
 
-| URL | Description |
-| --- | --- |
-| **https://** netflix.com/S01E01.mkv | HTTPS protocol |
-| **http://** netflix.com/S01E01.mkv | HTTP protocol |
-| https:// **Pahe.in** /S01E01.mkv | Different domain |
-| https://netflix.com/ **the_name** _S01E01.mkv | Include title |
-| https://netflix.com/S01E01_ **720p_BluRay** .mkv | Include quality |
-| https://netflix.com/S01E01 **.mp4** | Different foramt |
+| URL | Description | Status |
+| --- | --- | :---: |
+| **http://** netflix.com/S01E01.mkv | HTTP protocol | :heavy_check_mark: |
+| **https://** netflix.com/S01E01.mkv | HTTPS protocol | :heavy_check_mark: |
+| https:// **Pahe.in** /S01E01.mkv | Different domain | :heavy_check_mark: |
+| https:// netflix.com/  **the_name** _S01E01.mkv | Include title | :heavy_check_mark: |
+| https:// netflix.com/S01E01_ **720p_BluRay** .mkv | Include quality | :heavy_check_mark: |
+| https:// netflix.com/S01E01 **.mp4** | Different foramt | :heavy_check_mark: |
 <br />
 <br />
 
-- *All 3-character video formats are acceptable
-- *There should be no separator between chapter and episode
-- *All separator characters are allowed ('-', '_', '.' ,...) except spaces (' ', '%20')
+* All 3-character video formats are acceptable
+* There should be no separator between chapter and episode
+* All separator characters are allowed (  - ,     _ ,     .     ,... ) except spaces ( '    ',     %20  )
 <br />
 <br />
 <br />
