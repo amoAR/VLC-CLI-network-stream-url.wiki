@@ -24,7 +24,7 @@ So :
 
 **_Example:_**
 
-| URL | Description | Status |
+| Network URL | Description | Status |
 | --- | --- | :---: |
 | **http://** netflix.com/S01E01.mkv | HTTP protocol | :heavy_check_mark: |
 | **https://** netflix.com/S01E01.mkv | HTTPS protocol | :heavy_check_mark: |
@@ -37,7 +37,7 @@ So :
 
 * All 3-character video formats are acceptable
 * There should be no separator between chapter and episode
-* All separator characters are allowed (  - ,     _ ,     .     ,... ) except spaces ( '    ',     %20  )
+* All separator characters are allowed ( - ,  _ ,  . ,  ... ) except spaces ( '    ',  %20 )
 <br />
 <br />
 <br />
