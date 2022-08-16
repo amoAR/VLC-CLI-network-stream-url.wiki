@@ -6,7 +6,7 @@ As you probably noticed, this program very simply takes a video link (a movie or
 <br />
 <br />
 - For more information about features, use menu on the right to select subject you want to know more about :arrow_right:
-- If you want to know more about the commands of the program, use the `-help`
+- If you want to know more about the commands of the program, use `-help` command
 <br />
 <br />
 <br />
