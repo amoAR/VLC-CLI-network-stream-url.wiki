@@ -5,4 +5,8 @@ As you probably noticed, this program very simply takes a video link (a movie or
 <br />
 <br />
 <br />
-For more information, use the sidebar menu on the right to select the feature you want to know more about :arrow_right:
+- For more information about features, use the sidebar menu on the right to select the feature you want to know more about :arrow_right:
+- If you want to know more about the commands of the program, use the `-help`
+<br />
+<br />
+<br />
