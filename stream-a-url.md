@@ -16,3 +16,6 @@ Enter the network URL of the movie you want. that's it!
 - Currently only HTTP and HTTPS URLs are supported
 
 - Do not forget to use [valid URLs](https://github.com/amoAR/VLC-CLI-network-stream-url/wiki/valid-url)
+<br />
+<br />
+<br />
